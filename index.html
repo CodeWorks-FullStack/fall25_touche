@@ -15,10 +15,12 @@
   <link
     href="https://fonts.googleapis.com/css2?family=Domine:wght@400..700&family=Lato:ital,wght@0,100;0,300;0,400;0,700;0,900;1,100;1,300;1,400;1,700;1,900&display=swap"
     rel="stylesheet">
+  <script id="debug-script" src="https://cdn.jsdelivr.net/gh/MickShannahan/style-debug@latest/debug.min.js"
+    defer></script>
   <link rel="stylesheet" href="style.css">
 </head>
 
-<body>
+<body class="">
   <!-- <section class="container">
     NOTE basic row/col layout, cols evenly share the row, or wrap when the row is too small
     <div class="row border">
@@ -61,8 +63,8 @@
     </div>
   </section> -->
 
-  <nav class="container">
-    <section class="row p-3">
+  <nav class="container-fluid bg-white">
+    <section class="row p-3 px-5">
       <div class="col">Touche</div>
       <div class="col text-end">
         <span class="mdi mdi-menu"></span>
@@ -84,6 +86,50 @@
 
     </section>
   </header>
+
+  <main class="container">
+    <section class="row p-5">
+      <!-- NOTE row directly in another row, is a no go -->
+      <!-- <section class="row">here</section> -->
+      <div class="col-12 col-md-2 py-3">Take a coffee break</div>
+
+      <!-- NOTE img-fluid is a great standard class to used for images. It will size them to the 'parent' of the image, in this case the col right above it -->
+      <div class="col-12 col-md-4 py-3">
+        <img class="img-fluid"
+          src="https://images.unsplash.com/photo-1495862433577-132cf20d7902?w=1400&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MTh8fGNvZmZlZXxlbnwwfHwwfHx8MA%3D%3D"
+          alt="pouring a cup of coffee">
+      </div>
+
+      <div class="col-12 col-md-6 py-3 align-self-center">
+        <h2>Always amazing experience</h2>
+        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Ducimus sapiente modi maiores, quo nisi ut incidunt
+          nemo? Magnam dolorem veniam nesciunt, impedit autem, vel minus excepturi obcaecati suscipit minima iusto!</p>
+      </div>
+    </section>
+
+    <section class="row p-5">
+
+      <!-- NOTE we can make a column display flex (d-flex) to create a special alignment for just this one column in the row -->
+      <!-- NOTE Order changes the order that this item is displayed in the flex box. In this case that is the parent row -->
+      <!-- NOTE order-md-x means this order is only applied past the "medium" breakpoint, under the medium breakpoint, the order is just as the HTML has the laid out -->
+      <div class="col-12 col-md-2 order-md-2 py-3 d-flex align-items-end">
+        <p>Great variety of foods you will enjoy.</p>
+      </div>
+      <div class="col-12 col-md-4 order-md-3 py-3">
+        <img class="img-fluid"
+          src="https://plus.unsplash.com/premium_photo-1664191866501-5e7ad9f07a1a?w=1600&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MTN8fGNvZmZlZSUyMHNob3B8ZW58MHx8MHx8fDA%3D"
+          alt="indoor of a coffee shop">
+      </div>
+      <!-- NOTE align-self-center moves just this one column into the center of the row -->
+      <div class="col-12 col-md-6 order-md-1 py-3 align-self-center">
+        <h2>Beautiful Outdoor Seating</h2>
+        <p>Lorem ipsum, dolor sit amet consectetur adipisicing elit. Maxime, soluta quasi? Animi totam facere at
+          corporis, ut perspiciatis ratione voluptas enim accusantium tempore voluptatum recusandae vitae. Ullam est
+          atque temporibus.</p>
+      </div>
+
+    </section>
+  </main>
 
 </body>
 
