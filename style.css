@@ -1,3 +1,28 @@
 body {
   /* color: red; */
+  /* filter: contrast(.2) brightness(1.1); */
+  font-family: "Lato", sans-serif;
+}
+
+header h1 {
+  font-size: 72px;
+  font-family: "Domine", serif;
+}
+
+/* NOTE it's important that this be applied to our row, so the row has extra space to then align, the col into it's center */
+.hero-section {
+  min-height: 86vh;
+}
+
+.bg-cool-coffee {
+  background-image: url(https://images.unsplash.com/photo-1511081692775-05d0f180a065?q=80&w=1372&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D);
+  background-position: left center;
+}
+
+/* .row {
+  filter: blur(1px);
+} */
+
+.bg-cool-coffee .row {
+  backdrop-filter: brightness(.35) blur(.1px);
 }
